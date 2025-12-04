@@ -1,0 +1,178 @@
+/* Full page background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f4ff;  /* soft light blue */
+}
+
+/* Navbar design */
+.navbar {
+  padding: 18px 30px;
+  background-color: #3A7BDA;
+  display: flex;
+  gap: 30px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navButton {
+  color: white;
+  text-decoration: none;
+}
+
+.navButton:hover {
+  text-decoration: underline;
+}
+
+/* Main container – wider & bigger */
+.container {
+  width: 90%;
+  max-width: 1200px;  /* wider */
+  margin: 40px auto; /* center perfectly */
+  background: white;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Heading size increased */
+h1 {
+  font-size: 45px;
+  color: #1f3b60;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 28px;
+  color: #264d73;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+/* Tables bigger & cleaner */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.info-table th {
+  background-color: #3A7BDA;
+  color: white;
+  padding: 14px;
+}
+
+.info-table td {
+  border: 1px solid #ccc;
+  padding: 14px;
+  background: #f9fbff;
+}
+
+/* Profile card */
+.profile-card {
+  padding: 30px;
+  width: 450px;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 5px solid #3A7BDA;
+}
+
+/* Modify button */
+.btn-modify {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: #3A7BDA;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-modify:hover {
+  background-color: #2a5fa8;
+}
+
+/* Form styling */
+.modification-form {
+  max-width: 600px;
+  margin: 30px 0;
+}
+
+.form-group {
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #1f3b60;
+  font-size: 16px;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3A7BDA;
+  box-shadow: 0 0 8px rgba(58, 123, 218, 0.2);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Form buttons */
+.btn-submit,
+.btn-cancel {
+  padding: 12px 30px;
+  margin-right: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit {
+  background-color: #3A7BDA;
+  color: white;
+}
+
+.btn-submit:hover {
+  background-color: #2a5fa8;
+}
+
+.btn-cancel {
+  background-color: #ccc;
+  color: #333;
+}
+
+.btn-cancel:hover {
+  background-color: #999;
+}
